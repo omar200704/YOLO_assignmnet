@@ -16,3 +16,21 @@ YOLO_assignmnet
 
 ### VisionEye Output
 [Watch VisionEye Video](https://drive.google.com/file/d/1n_plyUwMpLDPZzR0dCXVzgMqQqnhHt6E/view?usp=sharing)
+
+##Technologies Used
+
+Python
+
+YOLO
+
+Ultralytics
+
+OpenCV
+
+Kaggle
+
+Roboflow
+
+##Submission
+
+All four notebooks and their corresponding explanations, results, and output files are included in this project.
